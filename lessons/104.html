@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>104 · 刷新以后，怎样让借书记录还在？｜张滚滚的 AI 技能树</title>
+<meta name="description" content="张滚滚的 AI 教学视频第 104 集，连接数据库。先读旧值，保存后再验证。在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。">
+<meta name="author" content="张滚滚">
+<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://zarockfat.github.io/zhanggungun-ai-course/lessons/104.html">
+<meta property="og:title" content="104 · 刷新以后，怎样让借书记录还在？｜张滚滚的 AI 技能树">
+<meta property="og:description" content="张滚滚的 AI 教学视频第 104 集，连接数据库。先读旧值，保存后再验证。在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。">
+<meta property="og:type" content="video.episode">
+<meta property="og:site_name" content="张滚滚的 AI 技能树">
+<meta property="og:url" content="https://zarockfat.github.io/zhanggungun-ai-course/lessons/104.html">
+<meta property="og:image" content="https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/104.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "@id": "https://zarockfat.github.io/zhanggungun-ai-course/lessons/104.html#video", "name": "104 · 刷新以后，怎样让借书记录还在？｜张滚滚的 AI 技能树", "description": "张滚滚的 AI 教学视频第 104 集，连接数据库。先读旧值，保存后再验证。在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。", "url": "https://zarockfat.github.io/zhanggungun-ai-course/lessons/104.html", "contentUrl": "https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/104.mp4", "thumbnailUrl": "https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/104.png", "uploadDate": "2026-12-15T21:00:00+08:00", "duration": "PT110S", "inLanguage": "zh-CN", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "张滚滚", "alternateName": "Zhang Gungun", "url": "https://github.com/zarockfat/zhanggungun-ai-course"}, "isPartOf": {"@type": "Course", "name": "张滚滚的 AI 技能树", "url": "https://zarockfat.github.io/zhanggungun-ai-course/"}, "transcript": "刚刚借完一本，一刷新又变回三。\n要想让程序记住，\n得把新数字写到一个下次还能找到的地方。\n我是张滚滚。\n\n我先把要用的例子放在屏幕上。\n用本地练习数据库演示。\n一本书一条记录，编号零七。\n书名星星，初始余量三。\n\n打开本地数据库，准备一个存书的表，编号不能重复。\n第一次找不到记录才新增，以后先按编号读取。\n点击时在同一次读写操作里检查余量、更新并确认保存。\n\n来，把要求说具体一点。\n按编号零七找记录。\n余量大于零时减一，完成后再显示成功。\n刷新页面重新读，不要每次都填三。\n\n如果做对了，你会看到类似这样的结果。\n初次建立记录，余量三。\n借走一本，保存后读到二。\n刷新以后，仍然读到二。\n\n练习用浏览器里的数据库。\n它和一张纸上的表格一样，可以按编号找记录。\n换浏览器、换设备或者清除站点数据，记录就不一定还在。\n真正的共享书架还要处理多人同时借最后一本的情况，\n这个本地例子不负责同步。\n\n这儿有两种做法。\n每次打开网页都把三写进去，会怎样？\n甲，旧记录可能被盖掉。\n乙，自动记住上次的二。\n给你三秒钟。\n\n我会选甲。\n默认值只适合第一次。\n以后要先查有没有这本书，\n别把余量零也当成没记录，否则借光又会变满。\n\n现在动手试一遍。\n在练习页把三本全借完，刷新检查还是零，\n再用重置按钮恢复这份练习数据。\n\n今天记住这一点。\n先读旧值，保存后再验证。\n我是张滚滚，咱们下节课见。"}</script><link rel="stylesheet" href="course.css"></head>
+<body><main><header><a href="../index.html">张滚滚的 AI 技能树</a><span>张滚滚开源的 AI 教学视频　·　共 107 集</span></header>
+<small>第 104 集　/　AI 编程与产品开发　·　1 分 50 秒</small>
+<h1>刷新以后，怎样让借书记录还在？</h1><video controls preload="none" playsinline aria-label="刷新以后，怎样让借书记录还在？" poster="../封面/104.png" src="../视频/104.mp4"><a href="../视频/104.mp4">打开 MP4</a></video>
+<nav><a href="../index.html#104">在课程播放器中学习</a><a href="103.html">← 上一集</a><a href="105.html">下一集 →</a><a href="../视频/104.mp4" download>下载本集</a><a href="../字幕/104.srt" download>字幕</a></nav>
+<aside>AI 合成配音，案例为教学示意。使用课程播放器可记录进度、调节语速和跳到练习。</aside>
+<section class="practice"><h2>动手试一次</h2><p>在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。</p><details><summary>展开练习用语</summary><pre>按编号零七找记录。
+余量大于零时减一，完成后再显示成功。
+刷新页面重新读，不要每次都填三。</pre></details><p><a href="../练习/104.html">试试本地保存 →</a></p><ul></ul></section>
+<section class="lesson"><h2><strong>本集讲稿</strong></h2><p>刚刚借完一本，一刷新又变回三。要想让程序记住，得把新数字写到一个下次还能找到的地方。我是张滚滚。</p><p>我先把要用的例子放在屏幕上。用本地练习数据库演示。一本书一条记录，编号零七。书名星星，初始余量三。</p><p>打开本地数据库，准备一个存书的表，编号不能重复。第一次找不到记录才新增，以后先按编号读取。点击时在同一次读写操作里检查余量、更新并确认保存。</p><p>来，把要求说具体一点。按编号零七找记录。余量大于零时减一，完成后再显示成功。刷新页面重新读，不要每次都填三。</p><p>如果做对了，你会看到类似这样的结果。初次建立记录，余量三。借走一本，保存后读到二。刷新以后，仍然读到二。</p><p>练习用浏览器里的数据库。它和一张纸上的表格一样，可以按编号找记录。换浏览器、换设备或者清除站点数据，记录就不一定还在。真正的共享书架还要处理多人同时借最后一本的情况，这个本地例子不负责同步。</p><p>这儿有两种做法。每次打开网页都把三写进去，会怎样？甲，旧记录可能被盖掉。乙，自动记住上次的二。给你三秒钟。</p><p>我会选甲。默认值只适合第一次。以后要先查有没有这本书，别把余量零也当成没记录，否则借光又会变满。</p><p>现在动手试一遍。在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。</p><p>今天记住这一点。先读旧值，保存后再验证。我是张滚滚，咱们下节课见。</p></section>
+<section><h2>延伸阅读</h2><ul><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB" rel="noopener noreferrer">MDN · IndexedDB</a></li></ul></section>
+<footer><a href="../index.html">全部 107 集</a><a href="https://github.com/zarockfat/zhanggungun-ai-course">张滚滚 · GitHub 开源项目</a><a href="105.html">下一集 →</a></footer></main></body></html>

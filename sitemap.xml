@@ -1,0 +1,1293 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/</loc>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%AF%BE%E7%A8%8B%E6%9D%A5%E6%BA%90%E7%B4%A2%E5%BC%95.html</loc>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/01.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/01.png</video:thumbnail_loc>
+      <video:title>01 · 用大白话告诉你，AI 到底是什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 01 集，认识 AI。把“老地方”换成“老时间”，看看 AI 会不会先问你几点见。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/01.mp4</video:content_loc>
+      <video:duration>191</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/02.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/02.png</video:thumbnail_loc>
+      <video:title>02 · 大语言模型是怎么工作的？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 02 集，大语言模型。输入“去野餐，我带上了……只写一种答案”。把“野餐”换成“画画”，看看哪几个字变了。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/02.mp4</video:content_loc>
+      <video:duration>151</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/03.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/03.png</video:thumbnail_loc>
+      <video:title>03 · AI 和搜索引擎有什么区别？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 03 集，AI 和搜索。找两条公开的场馆通知，圈出发布日期和适用日期。哪条适用于你准备出发的那一天？</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/03.mp4</video:content_loc>
+      <video:duration>149</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/04.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/04.png</video:thumbnail_loc>
+      <video:title>04 · 这么多 AI，怎么选？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 04 集，挑选 AI 工具。用同一条模拟通知测试两个助手，分别检查时间地点、雨天安排和有没有多加事实。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/04.mp4</video:content_loc>
+      <video:duration>144</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/05.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/05.png</video:thumbnail_loc>
+      <video:title>05 · Token 到底怎么算？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 05 集，拆开一句话。用同一个分词器先试“我喜欢猫”，再试“我喜欢小猫。”，比较数字和切分位置。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/05.mp4</video:content_loc>
+      <video:duration>141</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/06.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/06.png</video:thumbnail_loc>
+      <video:title>06 · AI 一次能看多少内容？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 06 集，上下文窗口。把“和外婆散步、要平路、两公里以内”整理成一句要求，再让 AI 按这三项逐条核对方案。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/06.mp4</video:content_loc>
+      <video:duration>154</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/07.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/07.png</video:thumbnail_loc>
+      <video:title>07 · AI 为什么会一本正经地胡说八道？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 07 集，识别 AI 幻觉。拿一条公开通知，要求 AI 给出时间、地点和费用，并为每项摘出原句。没写的请标为未说明。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/07.mp4</video:content_loc>
+      <video:duration>147</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/08.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/08.png</video:thumbnail_loc>
+      <video:title>08 · 多模态 AI 能看懂什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 08 集，看图、听音与文字。拍三件普通物品，清单上多写一件。检查回答有没有把“没拍到”误写成“没有”。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/08.mp4</video:content_loc>
+      <video:duration>144</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/09.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/09.png</video:thumbnail_loc>
+      <video:title>09 · 能下载，就算开源吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 09 集，开源与闭源。挑一个公开项目，分别查找代码、模型和图片的使用条件。找不到就写“待确认”。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/09.mp4</video:content_loc>
+      <video:duration>162</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/10.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/10.png</video:thumbnail_loc>
+      <video:title>10 · 哪些信息别直接发给 AI？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 10 集，隐私与安全。自己编一条换书通知，删除与改写无关的信息。请 AI 压缩成一句话，再核对时间、地点和要带的东西。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/10.mp4</video:content_loc>
+      <video:duration>160</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/11.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/11.png</video:thumbnail_loc>
+      <video:title>11 · 我该装哪个 AI？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 11 集，选择工具。先试一小段，再决定用哪个。拿一段自己录的改期消息试两款工具，记下导入、识别、复制三步各花多久。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/11.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/12.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/12.png</video:thumbnail_loc>
+      <video:title>12 · 第一句话，到底怎么问？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 12 集，第一次对话。说清任务，也说清限制。换成你今天要做的两件小事，把总时间缩短五分钟，让它重新安排并验算。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/12.mp4</video:content_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/13.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/13.png</video:thumbnail_loc>
+      <video:title>13 · 上传了文件，怎么知道它读对了？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 13 集，分析文件。先对行，再算数。把本子改成八元，暂时不改合计。再让它核对，看看能不能发现差了两元。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/13.mp4</video:content_loc>
+      <video:duration>98</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/14.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/14.png</video:thumbnail_loc>
+      <video:title>14 · 怎么查到今天还有效的消息？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 14 集，联网搜索。打开原文，核对适用日期。选一个公共场馆，查下一个开放日，把答案里最重要的一句话和原网页并排放。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/14.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/15.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/15.png</video:thumbnail_loc>
+      <video:title>15 · 资料这么多，怎么做一份靠谱的比较？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 15 集，深度研究。条件对齐，再比结论。找两份介绍同一种植物的公开资料，各摘一条建议，标出它适用的环境。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/15.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/16.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/16.png</video:thumbnail_loc>
+      <video:title>16 · 什么时候值得多想一会儿？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 16 集，推理模型。把答案代回条件检查。自己写三条排队线索，故意拿掉一条，看工具会不会提醒你条件不足。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/16.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/17.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/17.png</video:thumbnail_loc>
+      <video:title>17 · 怎么让 AI 记住你的偏好？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 17 集，管理记忆。长期偏好和临时任务分开。用无关隐私的小偏好试一次保存和取消。没有记忆入口，就做一张可复制的偏好卡。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/17.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/18.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/18.png</video:thumbnail_loc>
+      <video:title>18 · 怎么让一个长期任务不串台？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 18 集，项目空间。固定规则放一起，材料标版本。给家庭旅行建一个小项目，分开写固定约定、每天的计划和最新变动。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/18.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/19.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/19.png</video:thumbnail_loc>
+      <video:title>19 · 越改越乱，怎么救回来？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 19 集，多轮对话。说清从哪版改，哪里不动。拿同一条通知连续改两次，第二次换语气，最后圈出始终没有变化的三项事实。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/19.mp4</video:content_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/20.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/20.png</video:thumbnail_loc>
+      <video:title>20 · 两份答案，怎么选出更好的？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 20 集，对比回答。先定标准，再看答案。用第二条模拟通知再比一次，记下哪个要求最常被漏掉。下一课咱们把它写进提示词。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/20.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/21.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/21.png</video:thumbnail_loc>
+      <video:title>21 · 怎么把一句模糊的话说清楚？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 21 集，提示词结构。材料、任务、格式说清楚。把练习里的群消息改成一张门口告示，看看哪条要求需要换，哪些事实不用动。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/21.mp4</video:content_loc>
+      <video:duration>98</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/22.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/22.png</video:thumbnail_loc>
+      <video:title>22 · 让 AI 扮演老师，有什么用？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 22 集，角色设定。角色要配上具体动作。把糖换成八支彩笔，分给两个人。自己回答第一问，观察它会不会根据你的回答接着问。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/22.mp4</video:content_loc>
+      <video:duration>99</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/23.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/23.png</video:thumbnail_loc>
+      <video:title>23 · 背景要交代到什么程度？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 23 集，背景信息。留下会改变答案的条件。把十分钟改成三分钟，其他条件不变，让它重新设计。对一对，还有没有来不及做完的环节。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/23.mp4</video:content_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/24.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/24.png</video:thumbnail_loc>
+      <video:title>24 · 什么叫把目标说具体？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 24 集，任务目标。先想读完要做什么。把指路牌改成一条发给志愿者的任务。试着写清他在哪里等、要提醒大家什么。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/24.mp4</video:content_loc>
+      <video:duration>93</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/25.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/25.png</video:thumbnail_loc>
+      <video:title>25 · 怎么让回答直接贴进表格？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 25 集，输出格式。先规定每行和每列是什么。再补一条小南借了海洋图册的记录，不写日期。看结果是不是三条明细，两个待确认。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/25.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/26.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/26.png</video:thumbnail_loc>
+      <video:title>26 · 说了半天风格，为什么不如给个例子？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 26 集，示例引导。给出例子，指出学哪一点。给坚果盒也取三个名字，再加一个不合格的例子，说清为什么不要它。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/26.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/27.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/27.png</video:thumbnail_loc>
+      <video:title>27 · 一段长要求，怎样写才好改？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 27 集，结构化提示。分段放信息，事实只写一遍。给运动会做一张同样的三段卡。把对象从同学换成家长，比较哪些字需要跟着变。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/27.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/28.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/28.png</video:thumbnail_loc>
+      <video:title>28 · 一整份小报，先做哪一步？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 28 集，拆解任务。先有目录，过一关再做下一步。把小报改成三页，保留小测验。说说合并哪两页更合适，再让它只改目录。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/28.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/29.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/29.png</video:thumbnail_loc>
+      <video:title>29 · 怎么让 AI 用对手里的资料？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 29 集，上下文管理。每份材料都要有用途。写两份虚构菜单，一份改价格，一份改营业时间。分开指定每一项应该查哪份文件。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/29.mp4</video:content_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/30.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/30.png</video:thumbnail_loc>
+      <video:title>30 · 为什么越改提示词，结果越不稳定？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 30 集，迭代提示词。一次改一项，留下对照。拿两段不同的活动介绍验证这条规则，记录两次是否都保住时间地点。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/30.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/31.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/31.png</video:thumbnail_loc>
+      <video:title>31 · 一段回答里，哪句话最该查？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 31 集，核查事实。同时核对数字和它的含义。找一条带数字的公开介绍，分别圈出数字、单位、统计对象和日期，看看原文支持到哪一步。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/31.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/32.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/32.png</video:thumbnail_loc>
+      <video:title>32 · 好用的问法，下次怎么直接拿来用？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 32 集，提示词库。把常用任务做成填空卡。挑一条这周用过的问法，换两份材料测试，留下能重复用的那一版。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/32.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/33.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/33.png</video:thumbnail_loc>
+      <video:title>33 · 一大段文字，怎么变成清楚的文档？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 33 集，Word排版。先理结构，再调样式。把三节换个顺序，试试能不能从大纲直接跳到雨天安排。再核对北门和大厅有没有混在一起。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/33.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/34.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/34.png</video:thumbnail_loc>
+      <video:title>34 · 让 AI 写公式，怎么知道算对了？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 34 集，Excel公式。先手算一行，再批量填充。再加一行零盒、单价八元，正确小计应该是零。用这行专门测试你的公式。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/34.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/35.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/35.png</video:thumbnail_loc>
+      <video:title>35 · 怎么让每一页只讲一个重点？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 35 集，PPT提纲。一页一个结论，证据跟上。把三页标题单独读一遍，请朋友复述最后要申请什么。他说不出来，就回去改最后一页。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/35.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/36.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/36.png</video:thumbnail_loc>
+      <video:title>36 · 开完会，谁来做，什么时候交？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 36 集，会议纪要。把建议、决定和行动分开。给记录补一句小周确认周四订场地。重新整理，看看建议和行动分别发生了什么变化。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/36.mp4</video:content_loc>
+      <video:duration>106</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/37.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/37.png</video:thumbnail_loc>
+      <video:title>37 · 人多了，活动就更受欢迎吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 37 集，数据分析。先选指标，再看分母。再做一场，报名五十人，来了四十五。它人数最少，到场率却是多少？算完用你的表核对。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/37.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/38.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/38.png</video:thumbnail_loc>
+      <video:title>38 · 写文章，怎么去掉空话？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 38 集，文章写作。让细节说话，别替真人编故事。把最近发生的一件小事说成三句话，删掉开心、难忘、感动这些词，只用动作让人感受到情绪。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/38.mp4</video:content_loc>
+      <video:duration>106</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/39.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/39.png</video:thumbnail_loc>
+      <video:title>39 · 忙了一周，报告到底写什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 39 集，工作报告。用结果说进展，用动词说下一步。把目标换成五十本，完成量保持不变。请 AI 重写比例和剩余数量，再拿计算器查一遍。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/39.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/40.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/40.png</video:thumbnail_loc>
+      <video:title>40 · 怎么写一封让人好回复的邮件？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 40 集，邮件写作。一封邮件只求一个明确回复。把对象换成一位第一次联系的老师，保留时间与请求，只加一句必要的自我介绍。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/40.mp4</video:content_loc>
+      <video:duration>110</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/41.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/41.png</video:thumbnail_loc>
+      <video:title>41 · 写给嘴巴念的稿子，怎么改？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 41 集，口播脚本。一句话配一个看得见的动作。把钥匙换成两条相似的充电线，自己试读，看看哪句话能省掉而不影响演示。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/41.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/42.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/42.png</video:thumbnail_loc>
+      <video:title>42 · 怎么让故事里的意外有来由？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 42 集，小说创作。让结尾用上前面的线索。把石墩换成一只来回摆渡的木盆，在第一段埋下新线索，再让 AI 重写结尾。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/42.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/43.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/43.png</video:thumbnail_loc>
+      <video:title>43 · 只说画漂亮一点，哪里不够？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 43 集，文字生成图片。先说构图，再谈风格。让同一只猫分别占画面三分之一和三分之二，把两张缩小并排看，选出轮廓更清楚的一张。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/43.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/44.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/44.png</video:thumbnail_loc>
+      <video:title>44 · 上传参考图，怎样只改想改的？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 44 集，参考图创作。先列不变项，再说变化。拿一张自己画的小物件，列出三个不变的特征和一个可变的背景，生成后逐一打勾。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/44.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/45.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/45.png</video:thumbnail_loc>
+      <video:title>45 · 画面只错了一小块，要整张重画吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 45 集，局部重绘。范围画清楚，边缘再检查。把示例换成一朵花，只改变花瓣颜色。放大看看花蕊和旁边的叶子有没有跟着变。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/45.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/46.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/46.png</video:thumbnail_loc>
+      <video:title>46 · 怎么让同一只猫演完三张图？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 46 集，角色一致性。角色特征固定，场景单独改。给这只猫设计阅读、散步、午睡三个场景。每次只改场景，把三个固定特征写在图旁边逐一核对。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/46.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/47.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/47.png</video:thumbnail_loc>
+      <video:title>47 · 一句话，怎么让画面动起来？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 47 集，文字生成视频。一条短片先做完一个动作。把左右方向对调，保留同一个场景和时长。生成两段后只比较起点和终点。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/47.mp4</video:content_loc>
+      <video:duration>106</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/48.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/48.png</video:thumbnail_loc>
+      <video:title>48 · 怎样让一张静图动得自然？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 48 集，图片生成视频。静图定外观，文字说运动。用自己的一张窗边插画试一次，只让一片叶子动。再检查窗框四条边有没有弯曲。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/48.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/49.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/49.png</video:thumbnail_loc>
+      <video:title>49 · 一段故事，怎么拆成三个镜头？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 49 集，分镜设计。一镜一件事，先排顺序。把故事压成六秒钟，三行时长重新分配。拿计时器从头念一遍，看看哪些动作来不及做完。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/49.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/50.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/50.png</video:thumbnail_loc>
+      <video:title>50 · 画面靠近，是杯子动还是镜头动？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 50 集，镜头运动。分开描述主体运动和镜头运动。用同一只杯子分别写一条靠近和一条向右扫的提示。不要同时加转圈，比较两段画面的区别。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/50.mp4</video:content_loc>
+      <video:duration>109</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/51.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/51.png</video:thumbnail_loc>
+      <video:title>51 · 三个镜头，怎么让主角一直是它？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 51 集，视频角色控制。参考要清楚，接缝要检查。拿两段自己做的小片，暂停在接缝前后，对照脸、服装和运动方向，记下第一处变化。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/51.mp4</video:content_loc>
+      <video:duration>109</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/52.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/52.png</video:thumbnail_loc>
+      <video:title>52 · 怎样让 AI 旁白听起来像在聊天？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 52 集，语音合成。先改口语，再小幅提速。把明天换成具体的周日，分别生成原速和稍快两版。闭上眼睛听，圈出容易听错的字。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/52.mp4</video:content_loc>
+      <video:duration>109</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/53.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/53.png</video:thumbnail_loc>
+      <video:title>53 · 语音转文字，最容易错在哪儿？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 53 集，语音识别。先听清原话，再提取结论。把三点半说成三点十五，再加一句改到三点半，试试看逐字稿和最终清单有什么不同。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/53.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/54.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/54.png</video:thumbnail_loc>
+      <video:title>54 · 录音里有嗡嗡声，怎么处理？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 54 集，音频处理。先留原件，每次只改一点。录一句今天先试一次，分别保存原版和轻度处理版。戴耳机对照，听试这个字还清不清楚。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/54.mp4</video:content_loc>
+      <video:duration>111</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/55.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/55.png</video:thumbnail_loc>
+      <video:title>55 · 怎样让 AI 陪你开口说外语？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 55 集，外语陪练。让它等你回答，别替你说。把饮料换成茶，连续练三轮。最后关掉提示，试试自己说出想要什么和要几杯。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/55.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/56.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/56.png</video:thumbnail_loc>
+      <video:title>56 · 论文说有效，真的对所有人都有效吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 56 集，读懂论文。原文支持到哪儿，就说到哪儿。找一段公开摘要，画出对象、比较方式和结果，再写一句它还没回答的问题。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/56.mp4</video:content_loc>
+      <video:duration>112</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/57.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/57.png</video:thumbnail_loc>
+      <video:title>57 · 怎么让 AI 找到你卡住的那一步？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 57 集，个性化学习。让它看见你怎么想的。把一道最近做错的题和你的原想法给 AI，请它只给一个提示。做完关掉提示，独立讲给家人听。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/57.mp4</video:content_loc>
+      <video:duration>106</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/58.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/58.png</video:thumbnail_loc>
+      <video:title>58 · 一天排六个景点，真的走得完吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 58 集，旅行规划。行程里别忘了路上的时间。换一组虚构地点，先做两站路线。再加一站，要求 AI 明确说出为了加它要牺牲哪段时间。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/58.mp4</video:content_loc>
+      <video:duration>110</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/59.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/59.png</video:thumbnail_loc>
+      <video:title>59 · 两个书包，怎么选才不后悔？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 59 集，消费决策。先过硬条件，再比偏好。用两个家里现成的收纳盒做比较。先写硬条件，再测内部尺寸，看看最喜欢的那个会不会被筛掉。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/59.mp4</video:content_loc>
+      <video:duration>112</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/60.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/60.png</video:thumbnail_loc>
+      <video:title>60 · 家里总找不到东西，AI 能帮什么忙？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 60 集，日常问题。先试一周，让记录告诉你答案。挑一个每天遇到的小麻烦，写下现状和限制，试一个小改动。下一部分我们会把这个方法用到内容创作里。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/60.mp4</video:content_loc>
+      <video:duration>113</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/61.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/61.png</video:thumbnail_loc>
+      <video:title>61 · 怎么找到大家真想看的题目？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 61 集，内容选题。对准一个具体的麻烦。自己写五条生活里的小抱怨，分好组，挑一个能用十秒镜头讲清楚的。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/61.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/62.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/62.png</video:thumbnail_loc>
+      <video:title>62 · 开头哪句话能让人看下去？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 62 集，自媒体文案。开头答应的事，画面要做到。把题目换成防止书签滑落，写两个开头，配同一个动作，读一次计时。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/62.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/63.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/63.png</video:thumbnail_loc>
+      <video:title>63 · 封面缩到手机上还能看懂吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 63 集，封面设计。缩小再看，主角还在吗。给一张自己的物品照片做两种裁法，同一个标题，找朋友看两秒说出主题。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/63.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/64.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/64.png</video:thumbnail_loc>
+      <video:title>64 · 怎样让数字人说话和画面对上？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 64 集，数字人。一句一动作，关键处给特写。用自己的插画做十秒讲解，先静音看动作，再只听声音，最后一起放。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/64.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/65.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/65.png</video:thumbnail_loc>
+      <video:title>65 · 一条短视频，从想法到成片怎么走？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 65 集，内容制作。先列镜头，再补缺口。做一条十五秒草稿，给每个片段记好名字。下一节我们要让 AI 从资料里找答案。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/65.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/66.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/66.png</video:thumbnail_loc>
+      <video:title>66 · 怎么让 AI 按我们自己的规定回答？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 66 集，知识库入门。先放对资料，再查原句。找两段自己写的班级规则，给文件取名。试着问一题有答案的，一题没答案的。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/66.mp4</video:content_loc>
+      <video:duration>98</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/67.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/67.png</video:thumbnail_loc>
+      <video:title>67 · 它记得我的习惯，就知道新规定吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 67 集，资料和记忆。偏好管说法，文件管规定。把两行换成一句话，保持文件不变。看表达改变后，十天这个数字有没有跟着变。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/67.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/68.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/68.png</video:thumbnail_loc>
+      <video:title>68 · AI 怎么从一堆材料里找答案？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 68 集，检索增强。先看找到了什么，再看怎么答。把第二张拿走再问一次，然后放回来。比较两次引用，看看哪一步影响了答案。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/68.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/69.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/69.png</video:thumbnail_loc>
+      <video:title>69 · 没写同一个词，也能搜到吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 69 集，语义向量。按意思找，还要看条件。给续借再写三种口语说法，加一句意思相反的话，看看哪句容易配错。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/69.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/70.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/70.png</video:thumbnail_loc>
+      <video:title>70 · 有一万张卡，怎么挑出最像的几张？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 70 集，向量数据库。先限定范围，再比较相似度。在三张卡上再加一个有效或过期的标记。找出本馆目前能用的卡，写下筛选顺序。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/70.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/71.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/71.png</video:thumbnail_loc>
+      <video:title>71 · 引用旁边有个小数字，就能放心了吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 71 集，资料问答。点开引用，读完上下句。用练习里的两份通知问两次，第二次只选修订稿，看看能不能查出原来的地点。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/71.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/72.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/72.png</video:thumbnail_loc>
+      <video:title>72 · 笔记攒了几百条，怎么开始整理？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 72 集，个人知识库。从常问的一件事开始整理。找三条自己的兴趣笔记，给每份标上状态，做一张下次能照着查的小目录。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/72.mp4</video:content_loc>
+      <video:duration>99</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/73.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/73.png</video:thumbnail_loc>
+      <video:title>73 · 大家共用一个资料库，谁能看什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 73 集，团队知识库。先分清谁能读，再让助手查。用两份虚构通知画权限表，把允许和拒绝都测一次，再加一位负责更新的人。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/73.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/74.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/74.png</video:thumbnail_loc>
+      <video:title>74 · 换了资料，怎么知道回答真变好了？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 74 集，回答验收。固定题目，连同证据一起查。加一道换种说法的题，做个四行记录表。下一节用接口把取数据这一步接起来。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/74.mp4</video:content_loc>
+      <video:duration>110</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/75.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/75.png</video:thumbnail_loc>
+      <video:title>75 · 两个软件怎么互相问问题？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 75 集，认识接口。先约好怎么问，怎么回。把库存改成零，分别问零七和九九。给两种结果各设计一句页面提示。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/75.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/76.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/76.png</video:thumbnail_loc>
+      <video:title>76 · 为什么书号零七要加引号？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 76 集，读懂JSON。先看字段名，再看值的类型。试着删一个逗号，看看报错，再把它补回去。最后保留书号零七，把余量改成零，可借改成假。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/76.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/77.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/77.png</video:thumbnail_loc>
+      <video:title>77 · 表单一提交，另一个软件怎么知道？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 77 集，事件通知。认准同一件事，别重复办理。写下三个事件编号，一零一、一零一、一零二。按顺序走一遍，记下每次处理后的总数。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/77.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/78.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/78.png</video:thumbnail_loc>
+      <video:title>78 · 怎样把一件常做的事变成固定步骤？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 78 集，工作流。画清每一步交给下一步什么。换成全是空行的书单，写一条没有新书时的提示，别让系统发出一条空通知。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/78.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/79.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/79.png</video:thumbnail_loc>
+      <video:title>79 · 一次来三本书，怎么逐本判断？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 79 集，节点和循环。循环逐个看，条件决定去向。加一本没填数量的云朵，在纸上跑完四轮，检查可借两条、等候一条、待核对一条。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/79.mp4</video:content_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/80.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/80.png</video:thumbnail_loc>
+      <video:title>80 · 怎样把一句通知改写做成可重复的流程？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 80 集，扣子工作流。固定要求，换掉输入。把时间也换一次，保存两份测试结果，圈出跟着输入改变的字。先用测试模式，不连接群消息。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/80.mp4</video:content_loc>
+      <video:duration>113</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/81.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/81.png</video:thumbnail_loc>
+      <video:title>81 · 输入一段话，怎么只拿到想要的结果？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 81 集，Dify工作流。连好执行顺序，还要选对变量。把小夏换成小林，再运行一次。检查最后显示的姓名和原留言是否一致。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/81.mp4</video:content_loc>
+      <video:duration>113</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/82.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/82.png</video:thumbnail_loc>
+      <video:title>82 · 不接外部账号，能试出一条自动化吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 82 集，n8n工作流。改上游，看下游会不会跟着变。再加一个活动字段，把欢迎语扩展成你好，小夏，欢迎参加换书会。保持手动测试。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/82.mp4</video:content_loc>
+      <video:duration>111</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/83.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/83.png</video:thumbnail_loc>
+      <video:title>83 · 报名表里有两条小林，到底算几人？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 83 集，数据自动处理。先定去重规则，再核对总数。打开四行练习表，把第二行改成同编号不同活动。重新分组，查查总数是不是仍然为四。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/83.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/84.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/84.png</video:thumbnail_loc>
+      <video:title>84 · 怎么让 AI 每周出草稿，又不乱编？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 84 集，内容自动化。原表给事实，草稿等审核。给故事活动补上两场，跑第二版。只圈出应该变化的部分，其他数字不许动。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/84.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/85.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/85.png</video:thumbnail_loc>
+      <video:title>85 · 周报系统怎样才算可以交给同事？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 85 集，自动化办公。能暂停、能重跑、能交接。写一张值班卡，注明没交找谁，重跑看哪个编号，谁能最终确认。下一课让助手自己选择下一步。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/85.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/86.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/86.png</video:thumbnail_loc>
+      <video:title>86 · 一个能自己找办法的助手，怎么工作？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 86 集，认识智能体。给目标，也给停止条件。把第一本余量改成一，看看第二次库存查询还能不能省下来。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/86.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/87.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/87.png</video:thumbnail_loc>
+      <video:title>87 · 每件事都要让 AI 自己决定吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 87 集，智能体和流程。规则固定就照做，需要判断再选择。画一条找书路线，在可以自由选择的那一步画圈，在一定要人确认的地方画一只手。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/87.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/88.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/88.png</video:thumbnail_loc>
+      <video:title>88 · AI 说查过了，真的查了吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 88 集，函数调用。提出请求和拿到结果是两件事。在本课练习里分别查零七、零八和九九，比较有库存、无库存和没有记录。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/88.mp4</video:content_loc>
+      <video:duration>109</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/89.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/89.png</video:thumbnail_loc>
+      <video:title>89 · 换一个助手，工具要从头接一遍吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 89 集，MCP入门。连接有约定，能力看授权。把服务换成只查开放时间的服务，重画三张卡，看看哪项能力消失了。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/89.mp4</video:content_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/90.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/90.png</video:thumbnail_loc>
+      <video:title>90 · 怎样把常用做法教给下一位助手？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 90 集，技能包。常用做法写成说明，再换例子测。打开随课说明，把荐书卡改成观影卡，补一条什么情况下不要使用的例子。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/90.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/91.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/91.png</video:thumbnail_loc>
+      <video:title>91 · 只说过一次的要求，下次还要照做吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 91 集，智能体记忆。分清这一次和以后每一次。写一句只在本次有效的要求，再写一句可以长期使用的偏好。换个任务看看哪条应该留下。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/91.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/92.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/92.png</video:thumbnail_loc>
+      <video:title>92 · 两个助手一起写，怎么反而更容易检查？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 92 集，多智能体协作。交接草稿，也交接证据。在草稿里故意再改错一个地点，看看第二个对话能不能同时指出日期和地点。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/92.mp4</video:content_loc>
+      <video:duration>104</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/93.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/93.png</video:thumbnail_loc>
+      <video:title>93 · 能帮我写邮件，就能替我发吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 93 集，工具权限。只给这件事需要的权限。在纸上列五件常做的事，给每件标上允许、先确认或关闭。用虚构内容演练一次拒绝。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/93.mp4</video:content_loc>
+      <video:duration>100</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/94.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/94.png</video:thumbnail_loc>
+      <video:title>94 · 能不能做个只回答换书会问题的助手？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 94 集，搭建个人助手。给助手一份清楚的工作说明。再加一道陷阱题，问能不能带三本就借走三本。检查它会不会区分交换和借阅。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/94.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/95.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/95.png</video:thumbnail_loc>
+      <video:title>95 · 说一句你是优秀编辑，就能交活吗？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 95 集，训练岗位助手。用新材料验收，别只看样稿。把岩石简介交给助手，再拿掉数量试一次。记录它在哪种情况下会补出不存在的数字。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/95.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/96.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/96.png</video:thumbnail_loc>
+      <video:title>96 · 三位助手各写一份，最后听谁的？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 96 集，管理多个助手。分工有边界，定稿有负责人。画一张交接表，故意放进一个过期日期，看谁能拦下来。下一阶段，我们自己做个借书小工具。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/96.mp4</video:content_loc>
+      <video:duration>110</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/97.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/97.png</video:thumbnail_loc>
+      <video:title>97 · 没写过代码，第一步要懂什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 97 集，编程第一步。先讲清输入、处理和输出。打开练习里的借书小工具，按三次，再多按一次。对照你的纸上规则，看看按钮发生了什么。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/97.mp4</video:content_loc>
+      <video:duration>102</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/98.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/98.png</video:thumbnail_loc>
+      <video:title>98 · 把想法说出来，怎样让 AI 做出第一版？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 98 集，用自然语言编程。一次只做一个能验证的变化。在小工具里试一次，再写一条新要求，归还一本时不能超过三。把预期数字列出来。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/98.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/99.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/99.png</video:thumbnail_loc>
+      <video:title>99 · 打开编程助手，第一句话该说什么？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 99 集，AI编程工具。先看改哪里，再看改了什么。在练习副本把文字改回来，比较两次改动。说清哪些在管显示，哪些在管数量。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/99.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/100.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/100.png</video:thumbnail_loc>
+      <video:title>100 · 改坏了网页，怎么找回昨天的版本？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 100 集，使用GitHub。每次改动，留下能读懂的记录。给说明增加一句借完后按钮会变灰。对比修改前后，看看有没有动到程序文件。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/100.mp4</video:content_loc>
+      <video:duration>111</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/101.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/101.png</video:thumbnail_loc>
+      <video:title>101 · 一个网页里，哪部分负责让按钮动起来？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 101 集，开发网页。页面分结构、样式和动作。把书名换成海边，给按钮换一种颜色，再点四次，核对仍然停在零。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/101.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/102.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/102.png</video:thumbnail_loc>
+      <video:title>102 · 网页能用，怎么把同一个功能搬进小程序？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 102 集，开发小程序。事件接到方法，数据带动画面。在模拟器里把初始值改为一。点一次检查按钮，再找一处能显示已借完的位置。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/102.mp4</video:content_loc>
+      <video:duration>113</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/103.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/103.png</video:thumbnail_loc>
+      <video:title>103 · 点浏览器上的小图标，怎么弹出借书卡？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 103 集，浏览器扩展。小功能只申请必要能力。对照文件名找到弹出页，试着把标题改成练习书架。重新加载后检查，练完移除测试扩展。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/103.mp4</video:content_loc>
+      <video:duration>117</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/104.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/104.png</video:thumbnail_loc>
+      <video:title>104 · 刷新以后，怎样让借书记录还在？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 104 集，连接数据库。先读旧值，保存后再验证。在练习页把三本全借完，刷新检查还是零，再用重置按钮恢复这份练习数据。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/104.mp4</video:content_loc>
+      <video:duration>110</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/105.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/105.png</video:thumbnail_loc>
+      <video:title>105 · 怎么把偶尔不对，变成能修的问题？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 105 集，测试和修错。先复现，再修复，最后重测。用本课的两个版本各点四次，写下每次数字。再把起点改成零，看看第一下能不能扣。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/105.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/106.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/106.png</video:thumbnail_loc>
+      <video:title>106 · 自己能打开的网页，别人为什么打不开？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 106 集，产品部署。能打开、能操作、看得见该看的。在本地练习目录检查入口和相对路径，写一张发布前清单。只做演练也能完成这节课。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/106.mp4</video:content_loc>
+      <video:duration>121</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://zarockfat.github.io/zhanggungun-ai-course/lessons/107.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E5%B0%81%E9%9D%A2/107.png</video:thumbnail_loc>
+      <video:title>107 · 什么时候可以说，我做出了一个产品？｜张滚滚的 AI 技能树</video:title>
+      <video:description>张滚滚的 AI 教学视频第 107 集，做出第一款产品。从一个人、一个问题开始。选一个身边的小麻烦，找一位愿意试用的人，带着他的反馈做第二版。把第一版也留下，看看自己走了多远。</video:description>
+      <video:content_loc>https://zarockfat.github.io/zhanggungun-ai-course/%E8%A7%86%E9%A2%91/107.mp4</video:content_loc>
+      <video:duration>121</video:duration>
+      <video:publication_date>2026-12-15T21:00:00+08:00</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+</urlset>
