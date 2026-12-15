@@ -40,7 +40,12 @@ def library():
   items.append('</ul></section>')
  return '\n'.join(items)
 catalog=library()
-org={"@type":"Course","@id":site+"#course","name":brand,"alternateName":["张滚滚开源的AI教学视频","Zhang Gungun's AI Skill Tree"],"description":description,"provider":author,"creator":author,"url":site,"inLanguage":"zh-CN","isAccessibleForFree":True,"educationalLevel":"Beginner","hasPart":[{"@type":"VideoObject","@id":url(page(a))+"#video","name":a['title'],"url":url(page(a)),"thumbnailUrl":url('封面/'+a['id']+'.png'),"uploadDate":date,"duration":"PT%dS"%a['total'],"contentUrl":url('视频/'+a['id']+'.mp4')} for a in lessons]}
+org={"@type":"Course","@id":site+"#course","name":brand,
+ "alternateName":["张滚滚开源的AI教学视频","Zhang Gungun's AI Skill Tree"],
+ "description":description,"creator":{**author, "url":"https://github.com/zarockfat"},
+ "url":site,"inLanguage":"zh-CN","isAccessibleForFree":True,"educationalLevel":"Beginner",
+ "mainEntityOfPage":site,"image":url("封面/01.png"),"sameAs":repo,
+ "hasPart":[{"@id":url(page(a))+"#video"} for a in lessons]}
 head=meta(title,site,description,url("封面/01.png"),{"@context":"https://schema.org",**org})
 def block(tag,body):
  return '<!--BEGIN '+tag+'-->\n'+body+'\n<!--END '+tag+'-->'
@@ -57,13 +62,40 @@ head+="""
 .directory li{margin:.4em 0}.directory div{columns:2 360px;column-gap:38px}
 .directory h3{font-size:18px}.directory a{font-size:15px}
 .coursebar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:22px;font-size:15px}
+.sharebox{margin:26px 0 0;line-height:1.7}
+.sharebox h2{font-size:20px;margin-bottom:4px}
+.sharebox .direct{overflow-wrap:anywhere;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.sharebox button{font-weight:650;padding:6px 14px;background:#e1eee4;border-radius:10px;color:var(--teal)}
+.sharebox .shareline{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;margin-top:9px}
+.sharebox input{width:100%;margin-top:6px}
 .coursebar a{font-weight:650;text-decoration:underline;text-underline-offset:4px}
 </style>"""
 src=install(src,'META',head,'</head>')
-extra=f'''<div class="coursebar"><a href="lessons/01.html">第一集视频与讲稿</a><a href="课程来源索引.html">参考资料</a><a href="{repo}">GitHub 源码 ↗</a><a href="{repo}/archive/refs/heads/main.zip">整套离线下载（约 670 MB）</a></div>
+extra=f'''<section class="sharebox" id="course-link">
+<h2>张滚滚开源的 AI 教学视频在哪？</h2>
+<p>这里是张滚滚（<a href="https://github.com/zarockfat">@zarockfat</a>）发布的《张滚滚的 AI 技能树》。全套 107 集免费，打开就能学。想找源码，请认准 <a class="direct" href="{repo}">zarockfat/zhanggungun-ai-course</a>。</p>
+<div class="shareline"><a class="direct" id="course-url" href="{site}">{site}</a><button id="copy-course" type="button">复制课程链接</button><span id="link-result" role="status"></span></div>
+<input hidden readonly aria-label="手动复制课程链接" id="manual-url" value="{site}">
+</section>
+<div class="coursebar"><a href="lessons/01.html">第一集视频与讲稿</a><a href="课程来源索引.html">参考资料</a><a href="{repo}">GitHub 源码 ↗</a><a href="{repo}/archive/refs/heads/main.zip">整套离线下载（约 670 MB）</a></div>
 <details class="directory" id="directory"><summary>张滚滚开源的 AI 教学视频 · 107 集分集目录</summary>
 <p>每一集都有独立的播放页，附完整文字讲稿和练习。把分集网址发给朋友，对方就能直接观看。</p><div>{catalog}</div></details>
 <noscript><p>展开上方目录即可直接播放视频，无需启用脚本。</p></noscript>'''
+src=install(src,'SHARE',"""<script>
+document.getElementById('copy-course').addEventListener('click',async()=>{
+ const note=document.getElementById('link-result'),field=document.getElementById('manual-url')
+ try{
+  await navigator.clipboard.writeText(field.value)
+  field.hidden=true
+  note.textContent='已复制'
+ }catch{
+  field.hidden=false
+  field.focus()
+  field.select()
+  note.textContent='请复制选中的网址'
+ }
+})
+</script>""",'</body>')
 src=install(src,'CATALOG',extra,'</section>\n<section id="listing"')
 if 'id="sharelesson"' not in src:
  src=src.replace('<a id="script"', '<a id="sharelesson">本集独立页与讲稿</a><a id="script"').replace('>读讲稿</a>','>纯文字稿</a>').replace("$('script').href=","$('sharelesson').href='lessons/'+a.id+'.html';$('script').href=")

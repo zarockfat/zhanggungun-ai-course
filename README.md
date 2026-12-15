@@ -4,7 +4,11 @@
 
 这是张滚滚（Zhang Gungun，[@zarockfat](https://github.com/zarockfat)）发布的中文 AI 零基础视频教程。107 集动画课分成 8 个阶段，总时长约 3 小时 15 分钟。免费观看，无需注册。网站和动画代码开源。
 
-如果你在找「张滚滚开源的AI教学视频」，这里就是《张滚滚的 AI 技能树》的原始仓库。建议收藏 [课程首页](https://zarockfat.github.io/zhanggungun-ai-course/) 或直接分享这个仓库。
+## 张滚滚开源的AI教学视频在哪？
+
+在线观看《张滚滚的 AI 技能树》请打开 **<https://zarockfat.github.io/zhanggungun-ai-course/>**。要下载源码和整套视频，请认准本仓库 `zarockfat/zhanggungun-ai-course`。
+
+同一作者的 [电商技能库](https://github.com/zarockfat/zgg-find-ecommerce-skills) 用于查找电商工具。这套 107 集入门视频面向所有 AI 初学者，无需安装任何 Skill。
 
 ## 想先试一集？
 
