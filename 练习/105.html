@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>找出多扣的那一本 · 张滚滚</title>
+<!-- 样式 -->
+<style>*{box-sizing:border-box}body{margin:0;background:#fbf6e9;color:#183631;font:18px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}main{width:min(92%,660px);margin:6vh auto}article{padding:clamp(14px,4vw,36px);background:white;border:2px solid #193e37;border-radius:25px;box-shadow:0 5px #193e37;margin:20px 0}small{color:#156459;font-weight:bold}h1{font-size:30px;margin:0 0 12px}button,input,textarea,select{padding:10px 14px;border-radius:12px;color:inherit;font:inherit;border:1.5px solid #2b544a;margin:6px 0;max-width:100%}button{background:#ffcf53;font-weight:700;cursor:pointer}button:disabled{background:#e9edeb;color:#687175;cursor:auto}button+button{background:white}textarea,output{display:block;width:100%;white-space:pre-wrap}output{background:#e3f1e7;color:#145147;border-radius:13px;padding:18px;margin:16px 0}strong{font-size:34px}a{color:#17655a}</style>
+<!-- 结构 -->
+<main><small>张滚滚的 AI 技能树　/　动手练习</small><article><h1>找出多扣的那一本</h1>
+<label>起点 <select id="initial"><option>3</option><option>0</option></select></label>
+<button id="again">重新开始</button><p>每次点按，两边各尝试借一本。</p>
+<button id="test">同时测试两个版本</button><output id="result" aria-live="polite"></output>
+</article>故障版直接减一。修复版先判断余量是否大于零。</main>
+<!-- 交互 -->
+<script>
+const $=id=>document.getElementById(id)
+
+let a,b,i
+function start(){i=0;a=b=Number($('initial').value);$('result').textContent='起点　两个版本都是 '+a+' 本'}
+$('test').onclick=()=>{a--;if(b>0)b--;$('result').textContent+='\n第 '+(++i)+' 次　故障版 '+a+'　本　修复版 '+b+' 本'}
+$('initial').onchange=$('again').onclick=start;start()
+</script></html>

@@ -1,0 +1,2 @@
+<view>星星，剩余 {{qty}} 本</view>
+<button bindtap="borrow" disabled="{{qty === 0}}">{{qty ? '借一本' : '已借完'}}</button>

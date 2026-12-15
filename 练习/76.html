@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>读懂一条 JSON · 张滚滚</title>
+<!-- 样式 -->
+<style>*{box-sizing:border-box}body{margin:0;background:#fbf6e9;color:#183631;font:18px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}main{width:min(92%,660px);margin:6vh auto}article{padding:clamp(14px,4vw,36px);background:white;border:2px solid #193e37;border-radius:25px;box-shadow:0 5px #193e37;margin:20px 0}small{color:#156459;font-weight:bold}h1{font-size:30px;margin:0 0 12px}button,input,textarea,select{padding:10px 14px;border-radius:12px;color:inherit;font:inherit;border:1.5px solid #2b544a;margin:6px 0;max-width:100%}button{background:#ffcf53;font-weight:700;cursor:pointer}button:disabled{background:#e9edeb;color:#687175;cursor:auto}button+button{background:white}textarea,output{display:block;width:100%;white-space:pre-wrap}output{background:#e3f1e7;color:#145147;border-radius:13px;padding:18px;margin:16px 0}strong{font-size:34px}a{color:#17655a}</style>
+<!-- 结构 -->
+<main><small>张滚滚的 AI 技能树　/　动手练习</small><article><h1>读懂一条 JSON</h1>
+<label for="raw">改一改余量，或者删掉一个逗号试试。</label>
+<textarea id="raw" rows="6" spellcheck="false">{
+  "书号": "07",
+  "余量": 3,
+  "可借": true
+}</textarea><button id="check">检查我的数据</button><output id="out" aria-live="polite"></output>
+</article>只在本地读数据。检查规则仅针对本课示例。</main>
+<!-- 交互 -->
+<script>
+const $=id=>document.getElementById(id)
+
+$('check').onclick=()=>{
+ let d
+ try{d=JSON.parse($('raw').value)}catch(e){$('out').textContent='格式没通过。检查英文逗号、双引号和括号。';return}
+ let m=[]
+ if(!d||d.书号!=='07')m.push('这道题的书号要写成文字 "07"。')
+ if(!Number.isSafeInteger(d?.余量)||d.余量<0)m.push('余量应是非负整数，不能加双引号。')
+ if(typeof d?.可借!=='boolean')m.push('可借必须是 true 或 false。')
+ else if(d.可借!==(d.余量>0))m.push('可借状态和余量对不上。')
+ $('out').textContent=m.length?m.join('\n'):'通过！书号 07，余量 '+d.余量+' 本，'+(d.可借?'可以借阅。':'已借完。')
+}
+$('check').click()
+</script></html>

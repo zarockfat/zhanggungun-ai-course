@@ -1,0 +1,164 @@
+﻿集数,课程标题,资料提供方或平台,课程内资料名,原始网址
+01,用大白话告诉你，AI 到底是什么？,Google · 机器学习与 Gemini,Google · 什么是机器学习,https://developers.google.com/machine-learning/intro-to-ml/what-is-ml?hl=zh-cn
+01,用大白话告诉你，AI 到底是什么？,OECD,OECD · AI 系统的定义,https://oecd.ai/en/wonk/definition
+02,大语言模型是怎么工作的？,Google · 机器学习与 Gemini,Google · 大语言模型的工作方式,https://developers.google.com/machine-learning/crash-course/llm/transformers
+03,AI 和搜索引擎有什么区别？,OpenAI,OpenAI · 联网搜索和引用,https://help.openai.com/en/articles/9237897-chatgpt-search
+04,这么多 AI，怎么选？,OpenAI,OpenAI · 设计评估标准,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+05,Token 到底怎么算？,OpenAI,OpenAI · 词元计数,https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them
+05,Token 到底怎么算？,OpenAI,tiktoken · 分词工具,https://github.com/openai/tiktoken
+06,AI 一次能看多少内容？,Anthropic,Anthropic · 上下文窗口,https://platform.claude.com/docs/en/build-with-claude/context-windows
+07,AI 为什么会一本正经地胡说八道？,OpenAI,OpenAI · 核查生成的内容,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+08,多模态 AI 能看懂什么？,Google · 机器学习与 Gemini,Google · 图片理解,https://ai.google.dev/gemini-api/docs/image-understanding
+09,能下载，就算开源吗？,OSI,OSI · 开源 AI 定义 1.0,https://opensource.org/ai/open-source-ai-definition
+10,哪些信息别直接发给 AI？,Google · 机器学习与 Gemini,Google · Gemini 隐私说明,https://support.google.com/gemini/answer/13594961?hl=en
+10,哪些信息别直接发给 AI？,OpenAI,OpenAI · 数据控制,https://help.openai.com/en/articles/7730893-data-controls-faq
+10,哪些信息别直接发给 AI？,美国 FTC,FTC · 保护验证码,https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it
+11,我该装哪个 AI？,OpenAI,ChatGPT 功能概览,https://help.openai.com/en/articles/9275245-chatgpt-capabilities-overview
+11,我该装哪个 AI？,OpenAI,语音转文字,https://developers.openai.com/api/docs/guides/speech-to-text/
+12,第一句话，到底怎么问？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+13,上传了文件，怎么知道它读对了？,OpenAI,文件上传常见问题,https://help.openai.com/en/articles/8555545-file-uploads-faq
+13,上传了文件，怎么知道它读对了？,OpenAI,用 ChatGPT 分析数据,https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+14,怎么查到今天还有效的消息？,OpenAI,ChatGPT 搜索,https://help.openai.com/en/articles/9237897-chatgpt-search
+14,怎么查到今天还有效的消息？,OpenAI,核查模型回答,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+15,资料这么多，怎么做一份靠谱的比较？,OpenAI,深度研究,https://help.openai.com/en/articles/10500283-deep-research
+15,资料这么多，怎么做一份靠谱的比较？,OpenAI,核查模型回答,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+16,什么时候值得多想一会儿？,OpenAI,推理模型使用建议,https://developers.openai.com/api/docs/guides/reasoning-best-practices/
+17,怎么让 AI 记住你的偏好？,OpenAI,记忆功能,https://help.openai.com/en/articles/8590148-memory-faq
+18,怎么让一个长期任务不串台？,OpenAI,项目空间,https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+18,怎么让一个长期任务不串台？,OpenAI,文件上传常见问题,https://help.openai.com/en/articles/8555545-file-uploads-faq
+19,越改越乱，怎么救回来？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+20,两份答案，怎么选出更好的？,OpenAI,评估方法,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+20,两份答案，怎么选出更好的？,OpenAI,核查模型回答,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+21,怎么把一句模糊的话说清楚？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+21,怎么把一句模糊的话说清楚？,Google · 机器学习与 Gemini,Gemini 提示策略,https://ai.google.dev/gemini-api/docs/prompting-strategies
+22,让 AI 扮演老师，有什么用？,Anthropic,Claude 提示词指南,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+22,让 AI 扮演老师，有什么用？,OpenAI,学习模式,https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq
+23,背景要交代到什么程度？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+24,什么叫把目标说具体？,OpenAI,提示词设计,https://developers.openai.com/api/docs/guides/prompt-engineering/
+25,怎么让回答直接贴进表格？,Google · 机器学习与 Gemini,Gemini 提示策略,https://ai.google.dev/gemini-api/docs/prompting-strategies
+26,说了半天风格，为什么不如给个例子？,Google · 机器学习与 Gemini,Gemini 提示策略,https://ai.google.dev/gemini-api/docs/prompting-strategies
+26,说了半天风格，为什么不如给个例子？,Anthropic,Claude 提示词指南,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+27,一段长要求，怎样写才好改？,OpenAI,提示词设计,https://developers.openai.com/api/docs/guides/prompt-engineering/
+28,一整份小报，先做哪一步？,Anthropic,Claude 提示词指南,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+29,怎么让 AI 用对手里的资料？,OpenAI,提示词设计,https://developers.openai.com/api/docs/guides/prompt-engineering/
+29,怎么让 AI 用对手里的资料？,OpenAI,项目空间,https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+30,为什么越改提示词，结果越不稳定？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+30,为什么越改提示词，结果越不稳定？,OpenAI,评估方法,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+31,一段回答里，哪句话最该查？,OpenAI,核查模型回答,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+31,一段回答里，哪句话最该查？,OpenAI,ChatGPT 搜索,https://help.openai.com/en/articles/9237897-chatgpt-search
+32,好用的问法，下次怎么直接拿来用？,OpenAI,提示词设计,https://developers.openai.com/api/docs/guides/prompt-engineering/
+32,好用的问法，下次怎么直接拿来用？,OpenAI,评估方法,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+33,一大段文字，怎么变成清楚的文档？,Microsoft Office,Word 导航窗格,https://support.microsoft.com/zh-cn/word/use-the-navigation-pane-in-word
+33,一大段文字，怎么变成清楚的文档？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+34,让 AI 写公式，怎么知道算对了？,Microsoft Office,Excel 乘除法,https://support.microsoft.com/zh-cn/excel/multiply-and-divide-numbers-in-excel
+34,让 AI 写公式，怎么知道算对了？,OpenAI,用 ChatGPT 分析数据,https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+35,怎么让每一页只讲一个重点？,Microsoft Office,PowerPoint 基础,https://support.microsoft.com/zh-cn/powerpoint/basic-tasks-for-creating-a-powerpoint-presentation
+35,怎么让每一页只讲一个重点？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+36,开完会，谁来做，什么时候交？,OpenAI,语音转文字,https://developers.openai.com/api/docs/guides/speech-to-text/
+36,开完会，谁来做，什么时候交？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+37,人多了，活动就更受欢迎吗？,OpenAI,用 ChatGPT 分析数据,https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+37,人多了，活动就更受欢迎吗？,Microsoft Office,Excel 乘除法,https://support.microsoft.com/zh-cn/excel/multiply-and-divide-numbers-in-excel
+38,写文章，怎么去掉空话？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+39,忙了一周，报告到底写什么？,OpenAI,提示词设计,https://developers.openai.com/api/docs/guides/prompt-engineering/
+40,怎么写一封让人好回复的邮件？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+41,写给嘴巴念的稿子，怎么改？,Google · 机器学习与 Gemini,Gemini 提示策略,https://ai.google.dev/gemini-api/docs/prompting-strategies
+42,怎么让故事里的意外有来由？,Anthropic,Claude 提示词指南,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+43,只说画漂亮一点，哪里不够？,OpenAI,图像生成与编辑,https://developers.openai.com/api/docs/guides/image-generation/
+43,只说画漂亮一点，哪里不够？,Google · 机器学习与 Gemini,Gemini 图像生成,https://ai.google.dev/gemini-api/docs/image-generation
+44,上传参考图，怎样只改想改的？,Google · 机器学习与 Gemini,Gemini 图像生成,https://ai.google.dev/gemini-api/docs/image-generation
+44,上传参考图，怎样只改想改的？,OpenAI,图像生成与编辑,https://developers.openai.com/api/docs/guides/image-generation/
+45,画面只错了一小块，要整张重画吗？,OpenAI,图像生成与编辑,https://developers.openai.com/api/docs/guides/image-generation/
+46,怎么让同一只猫演完三张图？,Google · 机器学习与 Gemini,Gemini 图像生成,https://ai.google.dev/gemini-api/docs/image-generation
+47,一句话，怎么让画面动起来？,Google · 机器学习与 Gemini,视频提示词指南,https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide
+48,怎样让一张静图动得自然？,Google · 机器学习与 Gemini,视频生成指南,https://ai.google.dev/gemini-api/docs/video
+49,一段故事，怎么拆成三个镜头？,Google · 机器学习与 Gemini,视频提示词指南,https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide
+50,画面靠近，是杯子动还是镜头动？,Google · 机器学习与 Gemini,视频提示词指南,https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide
+51,三个镜头，怎么让主角一直是它？,Google · 机器学习与 Gemini,视频生成指南,https://ai.google.dev/gemini-api/docs/video
+52,怎样让 AI 旁白听起来像在聊天？,OpenAI,文字转语音,https://developers.openai.com/api/docs/guides/text-to-speech/
+53,语音转文字，最容易错在哪儿？,OpenAI,语音转文字,https://developers.openai.com/api/docs/guides/speech-to-text/
+54,录音里有嗡嗡声，怎么处理？,Audacity,Audacity 降噪,https://manual.audacityteam.org/man/noise_reduction.html
+55,怎样让 AI 陪你开口说外语？,OpenAI,学习模式,https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq
+56,论文说有效，真的对所有人都有效吗？,Google · NotebookLM,NotebookLM 帮助,https://support.google.com/notebooklm/answer/16164461?hl=en
+56,论文说有效，真的对所有人都有效吗？,OpenAI,核查模型回答,https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+57,怎么让 AI 找到你卡住的那一步？,OpenAI,学习模式,https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq
+58,一天排六个景点，真的走得完吗？,OpenAI,ChatGPT 搜索,https://help.openai.com/en/articles/9237897-chatgpt-search
+58,一天排六个景点，真的走得完吗？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+59,两个书包，怎么选才不后悔？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+59,两个书包，怎么选才不后悔？,OpenAI,评估方法,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+60,家里总找不到东西，AI 能帮什么忙？,OpenAI,怎样写清提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+61,怎么找到大家真想看的题目？,OpenAI,OpenAI · 提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+61,怎么找到大家真想看的题目？,Google · YouTube,YouTube · 缩略图与标题,https://support.google.com/youtube/answer/12340300?hl=zh-Hans
+62,开头哪句话能让人看下去？,Google · YouTube,YouTube · 缩略图与标题,https://support.google.com/youtube/answer/12340300?hl=zh-Hans
+62,开头哪句话能让人看下去？,OpenAI,OpenAI · 提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+63,封面缩到手机上还能看懂吗？,Google · YouTube,YouTube · 缩略图与标题,https://support.google.com/youtube/answer/12340300?hl=zh-Hans
+63,封面缩到手机上还能看懂吗？,W3C,W3C · 图像可访问性,https://www.w3.org/WAI/tutorials/images/
+64,怎样让数字人说话和画面对上？,Google · YouTube,YouTube · 合成内容披露,https://support.google.com/youtube/answer/14328491?hl=zh-Hans
+64,怎样让数字人说话和画面对上？,OpenAI,OpenAI · 文字转语音,https://developers.openai.com/api/docs/guides/text-to-speech/
+65,一条短视频，从想法到成片怎么走？,Google · YouTube,YouTube · 缩略图与标题,https://support.google.com/youtube/answer/12340300?hl=zh-Hans
+65,一条短视频，从想法到成片怎么走？,Google · YouTube,YouTube · 合成内容披露,https://support.google.com/youtube/answer/14328491?hl=zh-Hans
+66,怎么让 AI 按我们自己的规定回答？,Google · NotebookLM,Google · 笔记与资料,https://support.google.com/notebooklm/answer/16164461?hl=en
+66,怎么让 AI 按我们自己的规定回答？,OpenAI,OpenAI · 检索,https://developers.openai.com/api/docs/guides/retrieval/
+67,它记得我的习惯，就知道新规定吗？,OpenAI,OpenAI · 记忆功能,https://help.openai.com/en/articles/8590148-memory-faq
+67,它记得我的习惯，就知道新规定吗？,OpenAI,OpenAI · 检索,https://developers.openai.com/api/docs/guides/retrieval/
+68,AI 怎么从一堆材料里找答案？,OpenAI,OpenAI · 检索,https://developers.openai.com/api/docs/guides/retrieval/
+68,AI 怎么从一堆材料里找答案？,Dify,Dify · 知识检索,https://docs.dify.ai/en/use-dify/nodes/knowledge-retrieval
+69,没写同一个词，也能搜到吗？,OpenAI,OpenAI · 向量嵌入,https://developers.openai.com/api/docs/guides/embeddings/
+70,有一万张卡，怎么挑出最像的几张？,OpenAI,OpenAI · 检索,https://developers.openai.com/api/docs/guides/retrieval/
+70,有一万张卡，怎么挑出最像的几张？,OpenAI,OpenAI · 向量嵌入,https://developers.openai.com/api/docs/guides/embeddings/
+71,引用旁边有个小数字，就能放心了吗？,Google · NotebookLM,Google · 笔记与资料,https://support.google.com/notebooklm/answer/16164461?hl=en
+71,引用旁边有个小数字，就能放心了吗？,Google · NotebookLM,Google · 资料问答和引文,https://support.google.com/notebooklm/answer/16179559?hl=en
+72,笔记攒了几百条，怎么开始整理？,Google · NotebookLM,Google · 笔记与资料,https://support.google.com/notebooklm/answer/16164461?hl=en
+72,笔记攒了几百条，怎么开始整理？,Google · NotebookLM,Google · 资料问答和引文,https://support.google.com/notebooklm/answer/16179559?hl=en
+73,大家共用一个资料库，谁能看什么？,OpenAI,OpenAI · 智能体工作流安全,https://developers.openai.com/api/docs/guides/agent-builder-safety/
+73,大家共用一个资料库，谁能看什么？,Dify,Dify · 知识检索,https://docs.dify.ai/en/use-dify/nodes/knowledge-retrieval
+74,换了资料，怎么知道回答真变好了？,OpenAI,OpenAI · 测试与评估,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+75,两个软件怎么互相问问题？,MDN Web Docs,MDN · 接口,https://developer.mozilla.org/zh-CN/docs/Glossary/API
+75,两个软件怎么互相问问题？,OpenAI,OpenAI · 工具调用,https://developers.openai.com/api/docs/guides/function-calling/
+76,为什么书号零七要加引号？,MDN Web Docs,MDN · 使用 JSON,https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Core/Scripting/JSON
+77,表单一提交，另一个软件怎么知道？,GitHub,GitHub · Webhook,https://docs.github.com/zh/webhooks/about-webhooks
+78,怎样把一件常做的事变成固定步骤？,n8n,n8n · 第一条工作流,https://docs.n8n.io/try-it-out/tutorial-first-workflow/
+79,一次来三本书，怎么逐本判断？,n8n,n8n · 流程逻辑,https://docs.n8n.io/flow-logic/
+80,怎样把一句通知改写做成可重复的流程？,Coze 扣子,Coze · 工作流,https://docs.coze.com/guides/workflow
+81,输入一段话，怎么只拿到想要的结果？,Dify,Dify · 用户输入,https://docs.dify.ai/en/use-dify/nodes/user-input
+81,输入一段话，怎么只拿到想要的结果？,Dify,Dify · 大模型节点,https://docs.dify.ai/en/use-dify/nodes/llm
+81,输入一段话，怎么只拿到想要的结果？,Dify,Dify · 输出,https://docs.dify.ai/en/use-dify/nodes/output
+82,不接外部账号，能试出一条自动化吗？,n8n,n8n · 手动触发,https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.manualworkflowtrigger/
+82,不接外部账号，能试出一条自动化吗？,n8n,n8n · 编辑字段,https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.set/
+83,报名表里有两条小林，到底算几人？,n8n,n8n · 数据处理,https://docs.n8n.io/data/transforming-data/
+84,怎么让 AI 每周出草稿，又不乱编？,n8n,n8n · 流程逻辑,https://docs.n8n.io/flow-logic/
+84,怎么让 AI 每周出草稿，又不乱编？,OpenAI,OpenAI · 提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+85,周报系统怎样才算可以交给同事？,n8n,n8n · 第一条工作流,https://docs.n8n.io/try-it-out/tutorial-first-workflow/
+85,周报系统怎样才算可以交给同事？,n8n,n8n · 流程逻辑,https://docs.n8n.io/flow-logic/
+86,一个能自己找办法的助手，怎么工作？,Anthropic,Anthropic · 智能体与工作流,https://www.anthropic.com/engineering/building-effective-agents
+87,每件事都要让 AI 自己决定吗？,Anthropic,Anthropic · 智能体与工作流,https://www.anthropic.com/engineering/building-effective-agents
+87,每件事都要让 AI 自己决定吗？,n8n,n8n · 流程逻辑,https://docs.n8n.io/flow-logic/
+88,AI 说查过了，真的查了吗？,OpenAI,OpenAI · 工具调用,https://developers.openai.com/api/docs/guides/function-calling/
+89,换一个助手，工具要从头接一遍吗？,MCP,MCP · 架构,https://modelcontextprotocol.io/docs/learn/architecture
+90,怎样把常用做法教给下一位助手？,Agent Skills,Agent Skills · 技能说明,https://agentskills.io/what-are-skills
+91,只说过一次的要求，下次还要照做吗？,OpenAI,OpenAI · 会话记录,https://openai.github.io/openai-agents-python/sessions/
+91,只说过一次的要求，下次还要照做吗？,OpenAI,OpenAI · 记忆功能,https://help.openai.com/en/articles/8590148-memory-faq
+92,两个助手一起写，怎么反而更容易检查？,OpenAI,OpenAI · 任务交接,https://openai.github.io/openai-agents-python/handoffs/
+92,两个助手一起写，怎么反而更容易检查？,Anthropic,Anthropic · 智能体与工作流,https://www.anthropic.com/engineering/building-effective-agents
+93,能帮我写邮件，就能替我发吗？,OpenAI,OpenAI · 人工确认,https://openai.github.io/openai-agents-python/human_in_the_loop/
+93,能帮我写邮件，就能替我发吗？,OpenAI,OpenAI · 智能体工作流安全,https://developers.openai.com/api/docs/guides/agent-builder-safety/
+94,能不能做个只回答换书会问题的助手？,Anthropic,Anthropic · 智能体与工作流,https://www.anthropic.com/engineering/building-effective-agents
+94,能不能做个只回答换书会问题的助手？,OpenAI,OpenAI · 智能体工作流安全,https://developers.openai.com/api/docs/guides/agent-builder-safety/
+95,说一句你是优秀编辑，就能交活吗？,OpenAI,OpenAI · 测试与评估,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+95,说一句你是优秀编辑，就能交活吗？,OpenAI,OpenAI · 提示词,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+96,三位助手各写一份，最后听谁的？,OpenAI,OpenAI · 任务交接,https://openai.github.io/openai-agents-python/handoffs/
+96,三位助手各写一份，最后听谁的？,OpenAI,OpenAI · 人工确认,https://openai.github.io/openai-agents-python/human_in_the_loop/
+97,没写过代码，第一步要懂什么？,MDN Web Docs,MDN · 第一个网页,https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Getting_started/Your_first_website
+98,把想法说出来，怎样让 AI 做出第一版？,OpenAI,OpenAI · 编程实践,https://developers.openai.com/codex/learn/best-practices/
+99,打开编程助手，第一句话该说什么？,OpenAI,OpenAI · 编程实践,https://developers.openai.com/codex/learn/best-practices/
+100,改坏了网页，怎么找回昨天的版本？,GitHub,GitHub · 第一个仓库,https://docs.github.com/zh/get-started/start-your-journey/hello-world
+100,改坏了网页，怎么找回昨天的版本？,GitHub,GitHub · 处理敏感数据,https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+101,一个网页里，哪部分负责让按钮动起来？,MDN Web Docs,MDN · 第一个网页,https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Getting_started/Your_first_website
+102,网页能用，怎么把同一个功能搬进小程序？,腾讯云开发者社区,腾讯云社区 · 微信小程序,https://developer.cloud.tencent.com/article/1153332?policyId=1004
+102,网页能用，怎么把同一个功能搬进小程序？,腾讯云开发者社区,腾讯云社区 · 小程序更新数据,https://cloud.tencent.com/developer/article/1654105
+103,点浏览器上的小图标，怎么弹出借书卡？,Google · Chrome,Chrome · 开发第一个扩展,https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world?hl=zh-cn
+103,点浏览器上的小图标，怎么弹出借书卡？,Google · Chrome,Chrome · 弹出页面,https://developer.chrome.com/docs/extensions/develop/ui/add-popup
+104,刷新以后，怎样让借书记录还在？,MDN Web Docs,MDN · IndexedDB,https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
+105,怎么把偶尔不对，变成能修的问题？,MDN Web Docs,MDN · 脚本排错,https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong
+106,自己能打开的网页，别人为什么打不开？,GitHub,GitHub Pages · 创建站点,https://docs.github.com/zh/pages/getting-started-with-github-pages/creating-a-github-pages-site
+107,什么时候可以说，我做出了一个产品？,OpenAI,OpenAI · 测试与评估,https://developers.openai.com/api/docs/guides/evaluation-best-practices/
+107,什么时候可以说，我做出了一个产品？,OpenAI,OpenAI · 编程实践,https://developers.openai.com/codex/learn/best-practices/

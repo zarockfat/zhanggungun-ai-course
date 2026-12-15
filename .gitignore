@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.build/
+.work/
+*.log
+*.wav
+*.mp3
+*.pem
+*.key
+预览/
+动画工程/第一课/exports/
+视频/*-无旁白.mp4

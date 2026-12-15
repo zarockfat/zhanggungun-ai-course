@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>模拟一次函数调用 · 张滚滚</title>
+<!-- 样式 -->
+<style>*{box-sizing:border-box}body{margin:0;background:#fbf6e9;color:#183631;font:18px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}main{width:min(92%,660px);margin:6vh auto}article{padding:clamp(14px,4vw,36px);background:white;border:2px solid #193e37;border-radius:25px;box-shadow:0 5px #193e37;margin:20px 0}small{color:#156459;font-weight:bold}h1{font-size:30px;margin:0 0 12px}button,input,textarea,select{padding:10px 14px;border-radius:12px;color:inherit;font:inherit;border:1.5px solid #2b544a;margin:6px 0;max-width:100%}button{background:#ffcf53;font-weight:700;cursor:pointer}button:disabled{background:#e9edeb;color:#687175;cursor:auto}button+button{background:white}textarea,output{display:block;width:100%;white-space:pre-wrap}output{background:#e3f1e7;color:#145147;border-radius:13px;padding:18px;margin:16px 0}strong{font-size:34px}a{color:#17655a}</style>
+<!-- 结构 -->
+<main><small>张滚滚的 AI 技能树　/　动手练习</small><article><h1>模拟一次函数调用</h1>
+<label for="id">输入书号 07、08 或 99</label><br><input id="id" value="07" maxlength="2" size="6"> <button id="go">查库存</button><output id="out" aria-live="polite"></output>
+</article>本地模拟程序。没有连接真实图书馆或在线模型。</main>
+<!-- 交互 -->
+<script>
+const $=id=>document.getElementById(id)
+
+const data={'07':3,'08':0}
+$('go').onclick=()=>{
+ const id=$('id').value.trim()
+ if(!/^[0-9]{2}$/.test(id)){$('out').textContent='请输入两位数字';return}
+ let n=data[id],exists=n!==undefined
+ $('out').textContent='请求　查库存（"'+id+'"）\n返回　'+JSON.stringify(exists?{qty:n}:{error:'not_found'})+'\n回答　'+(exists?'还剩 '+n+' 本。':'没有这个编号的记录。')
+}
+$('go').click()
+</script></html>

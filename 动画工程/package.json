@@ -1,0 +1,14 @@
+{
+  "name": "zgg-ai-lesson",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "check": "node render.mjs 02 check",
+    "render": "node render.mjs",
+    "first": "cd \u7b2c\u4e00\u8bfe && node src/lesson.mjs render"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "张滚滚的借书卡练习",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

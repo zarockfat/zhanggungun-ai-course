@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>会记住余量的书架 · 张滚滚</title>
+<!-- 样式 -->
+<style>*{box-sizing:border-box}body{margin:0;background:#fbf6e9;color:#183631;font:18px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif}main{width:min(92%,660px);margin:6vh auto}article{padding:clamp(14px,4vw,36px);background:white;border:2px solid #193e37;border-radius:25px;box-shadow:0 5px #193e37;margin:20px 0}small{color:#156459;font-weight:bold}h1{font-size:30px;margin:0 0 12px}button,input,textarea,select{padding:10px 14px;border-radius:12px;color:inherit;font:inherit;border:1.5px solid #2b544a;margin:6px 0;max-width:100%}button{background:#ffcf53;font-weight:700;cursor:pointer}button:disabled{background:#e9edeb;color:#687175;cursor:auto}button+button{background:white}textarea,output{display:block;width:100%;white-space:pre-wrap}output{background:#e3f1e7;color:#145147;border-radius:13px;padding:18px;margin:16px 0}strong{font-size:34px}a{color:#17655a}</style>
+<!-- 结构 -->
+<main><small>张滚滚的 AI 技能树　/　动手练习</small><article><h1>会记住余量的书架</h1>
+<div>星星　·　编号 07</div><p>还剩 <strong id="qty">3</strong> 本</p>
+<button id="borrow">借一本</button> <button id="reset">重置练习</button>
+<output id="message" aria-live="polite">正在读取…</output>
+</article>只保存练习记录。刷新试试，切换浏览器或清除本地数据后可能无法保留。</main>
+<!-- 交互 -->
+<script>
+const $=id=>document.getElementById(id)
+
+let db
+function busy(on){$('borrow').disabled=on;$('reset').disabled=on}
+function fail(){busy(true);$('message').textContent='浏览器未允许本地数据库，未写入。请用允许站点数据的普通窗口打开。'}
+function update(action){
+  busy(true)
+  const tx=db.transaction('books','readwrite'),store=tx.objectStore('books')
+  let record
+  const get=store.get('07')
+  get.onsuccess=()=>{
+    record=get.result||{id:'07',qty:3}
+    if(action==='reset')record.qty=3
+    if(action==='borrow'&&record.qty>0)record.qty--
+    if(!get.result||action!=='read')store.put(record)
+  }
+  tx.oncomplete=()=>{
+    $('qty').textContent=record.qty
+    busy(false);$('borrow').disabled=record.qty===0
+    $('message').textContent=action==='read'?'已读取本机记录。':'已保存，余量 '+record.qty+' 本。'
+  }
+  tx.onabort=fail
+}
+busy(true)
+try{
+ const open=indexedDB.open('ZGG-lesson104-demo-v1',1)
+ open.onupgradeneeded=()=>open.result.createObjectStore('books',{keyPath:'id'})
+ open.onsuccess=()=>{db=open.result;update('read')}
+ open.onerror=fail
+}catch(e){fail()}
+$('borrow').onclick=()=>update('borrow')
+$('reset').onclick=()=>update('reset')
+
+</script></html>
